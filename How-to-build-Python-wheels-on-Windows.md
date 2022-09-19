@@ -1,6 +1,7 @@
 # Git clone the repositories
-
-Since all of the code is now public this is not a big deal.
+```bash
+git clone https://www.github.com/avast/yari --recursive 
+```
 
 # Install Visual Studio Build Tools
 
@@ -57,7 +58,10 @@ corresponds to the version of the build tools. "Build Tools for Visual Studio
 On windows `libyara.{a, so}` is called `libyara64.lib`, this means we have to
 link against `libyara64` in our `build.rs`.
 
-The build is based on the ps1 script in our yara by Marek.
+Example:
+```cmd.exe
+msbuild /m /p:Platform=x64 /p:Configuration=Release /p:PlatformToolset="v142" /p:WindowsTargetPlatformVersion="10.0.19041.0" windows\vs2017\yara.sln
+```
 
 # Build yari-sys
 
