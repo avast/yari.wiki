@@ -15,7 +15,7 @@ git tag -a v0.1.0 -m "Release v0.1.0"
 docker build -t yari_manylinux2014 -f docker/Dockerfile.manylinux2014 .
 docker run --rm -it --detach-keys="ctrl-@" yari_manylinux2014:latest
 cd yari-py
-YARI_USE_BUNDLED_BINDINGS=1 YARI_LIB_DIRS="/usr/x86_64-unknown-linux-gnu/lib/:/usr/lib/x86_64-linux-gnu/" maturin publish -u __token__ -p $PASS --no-sdist
+YARI_USE_BUNDLED_BINDINGS=1 YARI_LIB_DIRS="/usr/x86_64-unknown-linux-gnu/lib/:/usr/lib/x86_64-linux-gnu/" maturin publish -u __token__ -p $PASS --no-sdist -i python3.7 -i python3.8 -i python3.9 -i python3.10 -i python3.11
 ```
 
 # Windows
