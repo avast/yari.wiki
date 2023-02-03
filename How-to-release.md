@@ -8,7 +8,7 @@ git pull
 # Bump the version in toml files, I use `nvim -p yari-cli/Cargo.toml yari-py/Cargo.toml yari-sys/Cargo.toml`
 # Update the CHANGELOG
 cargo build
-cd yari-sys && cargo fuzz build
+cd yari-sys && cargo +nigtly fuzz build
 git add .
 git commit -m "Release v0.1.0"
 git tag -a v0.1.0 -m "Release v0.1.0"
