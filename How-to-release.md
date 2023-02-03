@@ -21,4 +21,6 @@ YARI_USE_BUNDLED_BINDINGS=1 YARI_LIB_DIRS="/usr/x86_64-unknown-linux-gnu/lib/:/u
 
 # Windows
 
+```bash
 maturin publish -u __token__ -p $PASS --no-sdist
+```
