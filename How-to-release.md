@@ -5,7 +5,7 @@ This are the temporary steps to until we have GithubActions release ready:
 ```bash
 git checkout master
 git pull
-# Bump the version in toml files
+# Bump the version in toml files, I use `nvim -p yari-cli/Cargo.toml yari-py/Cargo.toml yari-sys/Cargo.toml`
 # Write the CHANGELOG
 cargo build
 cd yari-sys && cargo fuzz build
