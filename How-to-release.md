@@ -17,7 +17,9 @@ docker run --rm -it --detach-keys="ctrl-@" yari_manylinux2014:latest
 read PASS
 cd yari-py && YARI_STATIC_BUILD=1 YARI_USE_BUNDLED_BINDINGS=1 YARI_LIB_DIRS="/usr/local/lib/:/usr/local/lib64/:/usr/x86_64-unknown-linux-gnu/lib/:/usr/lib/x86_64-linux-gnu/" $PYTHON_BUILDER -m maturin publish -u __token__ -p $PASS --no-sdist -i python3.7 -i python3.8 -i python3.9 -i python3.10 -i python3.11
 
-# if we are doing something with the build procedure I usually copy the wheel from docker containers
+# if we are doing something with the build procedure I usually use
+... maturin build ...
+# copy the wheel from docker containers
 # install it locally and run
 python -c 'import yari; c = yari.Context(); print(c.eval("time.now()"))'
 ```
