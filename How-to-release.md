@@ -28,6 +28,7 @@ python -c 'import yari; c = yari.Context(); print(c.eval("time.now()"))'
 ```
 
 # Windows
+- push the release commit to master
 - run the github action to build python wheels manually 
 ```bash
 twine upload --skip-existing -u __token__ -p $PASS *.whl
