@@ -14,4 +14,6 @@ cargo test
 # Run interactive cli
 cargo run -p yari-cli
 # I usually just test the cli using `time.now()` eval
+>> time.now()
+Integer(1676993435)
 ```
