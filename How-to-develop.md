@@ -10,4 +10,8 @@ cd yari/yari-sys/yara
 # Build and test
 cd ../..
 cargo test
+
+# Run interactive cli
+cargo run -p yari-cli
+# I usually just test the cli using `time.now()` eval
 ```
